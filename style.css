@@ -1,0 +1,104 @@
+* {
+    margin: auto;
+    padding: 0%;
+    box-sizing: border-box;
+    height: auto;
+}
+
+.Navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: cadetblue;
+
+
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+.nav-icons {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    background-color: cadetblue;
+
+
+}
+
+.Navbar li {
+    list-style: None;
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+.Background {
+    width: 100vw;
+    height: 100vh;
+    padding: 0%;
+    background-image: url('https://images.hdqwalls.com/wallpapers/after-sunset-minimal-4k-zm.jpg');
+    background-size: cover;
+    word-spacing: normal;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+
+.AboutMe {
+    width: 100vw;
+    height: 100vh;
+
+
+}
+
+.Skills {
+    width: 10vw;
+    height: 10vh;
+
+}
+
+.Tech {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.Tech img {
+    height: 100px;
+    width: auto;
+}
+
+.projects {
+    width: 20vw;
+    height: 20vh;
+
+}
+
+.contact {
+    width: 20vw;
+    height: 20vh;
+}
+
+.info-contact {
+    width: 20vw;
+    height: 20vh;
+
+
+}
+
+
+
+
+
+.footer {
+    width: 20vw;
+    height: 40vh;
+
+}
